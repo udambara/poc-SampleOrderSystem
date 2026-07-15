@@ -1,1 +1,4 @@
 .vs/
+PoC/bin/
+PoC/obj/
+data/

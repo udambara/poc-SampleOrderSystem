@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../ConsoleMVC/ConsoleMVC.vcxproj" Id="1a2b3c4d-0004-4a00-9a00-a4348071a104" />
+  <Project Path="../DataMonitor/DataMonitor.vcxproj" Id="1a2b3c4d-0003-4a00-9a00-a4348071a103" />
+  <Project Path="../DataPersistence/DataPersistence.vcxproj" Id="1a2b3c4d-0001-4a00-9a00-a4348071a101" />
+  <Project Path="../DummyDataGenerator/DummyDataGenerator.vcxproj" Id="1a2b3c4d-0002-4a00-9a00-a4348071a102" />
+  <Project Path="App/App.vcxproj" Id="1a2b3c4d-0000-4a00-9a00-a4348071a100" />
+</Solution>
