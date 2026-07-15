@@ -1,0 +1,12 @@
+[submodule "ConsoleMVC"]
+	path = ConsoleMVC
+	url = https://github.com/udambara/ConsoleMVC-kkom.git
+[submodule "DataPersistence"]
+	path = DataPersistence
+	url = https://github.com/udambara/DataPersistence-kkom.git
+[submodule "DataMonitor"]
+	path = DataMonitor
+	url = https://github.com/udambara/DataMonitor-kkom.git
+[submodule "DummyDataGenerator"]
+	path = DummyDataGenerator
+	url = https://github.com/udambara/DummyDataGenerator-kkom.git
